@@ -7,6 +7,6 @@ user-made DB fo RecipePicker (examples are already added)
 
 If there is missing recipe in the DB (no match for this meal type or season)
 Then user can either
-	- add new recipe;
-	- exit the program;
-	- start choosing process again.
+* add new recipe;
+* exit the program;
+* start choosing process again.
